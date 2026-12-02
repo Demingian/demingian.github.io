@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="句里是用于英文网页和 PDF 的语境翻译扩展。在原文旁理解词义，把释义、原句和出处收藏到手机单词本。">
+  <meta name="theme-color" content="#f8f7f4">
+  <meta property="og:title" content="句里 · 尹德明作品集">
+  <meta property="og:description" content="句里是用于英文网页和 PDF 的语境翻译扩展。在原文旁理解词义，把释义、原句和出处收藏到手机单词本。">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <title>句里 · 尹德明作品集</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="尹德明，作品集首页"><span class="brand-mark" aria-hidden="true">YD</span><span>尹德明</span></a>
+      <nav class="navigation" aria-label="主导航">
+        <a href="index.html#about">关于我</a>
+        <a href="index.html#experience">履历</a>
+        <a href="index.html#why">产品动机</a>
+        <a href="index.html#projects">项目</a>
+        <a href="index.html#questions">产品思考</a>
+        <a href="index.html#contact">联系</a>
+      </nav>
+      <a class="header-resume" href="assets/yin-deming-resume.pdf" download>简历 PDF</a>
+    </div>
+  </header>
+  <main id="main" class="wrap case">
+    <div class="case-back"><a href="index.html#projects">全部项目</a></div>
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="case-intro">
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>个人项目 · 2026 年 11 月</p>
+        <h1 id="case-title">句里</h1>
+        <p class="case-lead">给读英文时偶尔需要查词的人。划选网页或 PDF 里的英文，在原文旁看到贴合语境的简体中文释义或译文。收藏后，用手机也能找回当初那句话。</p>
+        <div class="actions">
+          <a class="button button-primary" href="#workflow">查看划词与回看</a>
+          <a class="button button-quiet" href="#verification">查看交付与验证</a>
+        </div>
+      </div>
+      <figure class="case-cover juli-capture">
+        <a href="assets/juli-pdf.png" aria-label="放大句里 PDF 划词截图">
+          <img src="assets/juli-pdf.png" alt="句里 PDF 阅读器选中 setback 后，浮层显示退界距离、音标、发音和收藏按钮" width="1120" height="760" fetchpriority="high">
+        </a>
+        <figcaption>扩展实图 · 在示例 PDF 的原文旁查看术语释义</figcaption>
+      </figure>
+    </section>
+
+    <section class="case-section" aria-labelledby="problem-title">
+      <div class="case-text-grid">
+        <div>
+          <h2 id="problem-title">查到了释义，还是读不懂原句</h2>
+          <p>我参考了 Define &amp; Translate 用前后文辅助释义、在网页浮层显示结果的做法，再把问题延伸到两个场景。读专业 PDF 时，要能准确选中想查的词；换到手机复习时，要能找回遇到这个词的原句。</p>
+        </div>
+        <div>
+          <h2>我负责的部分</h2>
+          <p>我确定了英译简中、网页与 PDF 的产品范围，提出手机单词本、自定义快捷键和音标等需求。试用中记录 PDF 拖选和浮层定位问题，用 Codex 协作实现、测试和部署。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="case-section" aria-labelledby="workflow-title">
+      <div class="case-section-heading">
+        <h2 id="workflow-title">从原文划词到手机回看</h2>
+      </div>
+      <div class="juli-example">
+        <div class="juli-example-copy">
+          <blockquote class="juli-quote" lang="en">The building must have a minimum <mark>setback</mark> of five meters from the street lot line.</blockquote>
+          <p><span lang="en">Setback</span> 的常见释义是「挫折」。在这份示例里，临街用地边界和五米距离表明它指的是<strong>「退界距离」</strong>。</p>
+          <div class="juli-flow">
+            <div>
+              <h3>在原文旁看到解释</h3>
+              <p>划选后点翻译图标，或按自定义快捷键。词和短语显示当前语境的释义，整句显示译文。也可展开参考原文，查看词典收录词的美式音标并听发音。</p>
+            </div>
+            <div>
+              <h3>换到手机找回原句</h3>
+              <p>在电脑收藏后，用同一账号打开私人单词本。词卡保留英文、释义、原句、文件名和页码，可用中英文搜索。</p>
+            </div>
+          </div>
+        </div>
+        <figure class="case-cover juli-capture juli-phone">
+          <a href="assets/juli-wordbook.png" aria-label="放大句里手机单词本截图">
+            <img src="assets/juli-wordbook.png" alt="手机单词本的 setback 词卡保留退界距离的释义、英文原句以及 PDF 文件名和页码" width="780" height="1300" loading="lazy">
+          </a>
+          <figcaption>手机单词本 · 测试词卡</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="iteration-title">
+      <div class="case-text-grid">
+        <div><h2 id="iteration-title">修正 PDF 拖选和浮层位置</h2></div>
+        <div><p>试读时，PDF 拖选范围曾与页面文字错位，浮层也曾出现在选区下方。更新后按渲染字体修正文字层的字宽，沿用浏览器原生选区。浮层优先显示在选区上方，再根据阅读区域的空间调整位置。</p></div>
+      </div>
+    </section>
+
+    <section id="verification" class="case-section" aria-labelledby="verification-title">
+      <div class="case-section-heading"><h2 id="verification-title">交付与验证</h2></div>
+      <div class="case-text-grid juli-verification">
+        <div>
+          <h3>交付</h3>
+          <p>Chrome 扩展 v1.3.0 已打包，私人单词本网页已部署。带文字层的 PDF 可划选翻译，扫描件需先做 OCR。</p>
+        </div>
+        <div>
+          <h3>验证</h3>
+          <p>用浏览器验证了网页和 PDF 划词、PDF 双向拖选、浮层避让、音标和发音调用。另用独立浏览器会话检查了收藏同步与手机端搜索。</p>
+        </div>
+      </div>
+      <details class="juli-details">
+        <summary>查看技术实现与模型测试</summary>
+        <dl>
+          <div>
+            <dt>选区与语境</dt>
+            <dd>桌面端使用 Manifest V3 扩展，PDF 阅读器基于 PDF.js。翻译时标出选区，再取前后各最多 240 个字符，供模型判断词义、指代和术语。</dd>
+          </div>
+          <div>
+            <dt>模型与发音</dt>
+            <dd>智谱 GLM-4-Flash-250414 和 GLM-4.5-Flash 做过真实调用，其余模型适配用模拟响应验证。接口限流时可切换模型或重试。音标查内置词典，朗读调用浏览器语音接口。</dd>
+          </div>
+          <div>
+            <dt>收藏同步</dt>
+            <dd>词卡先写入 IndexedDB，再通过登录会话同步到单词本。服务端使用 Cloudflare D1，按账号隔离数据，按账号与词卡 ID 去重，并支持重试。</dd>
+          </div>
+        </dl>
+      </details>
+    </section>
+
+    <nav class="case-next" aria-label="更多项目"><a class="button button-quiet" href="index.html#projects">全部项目</a><a class="button button-primary" href="doubao.html">下一项目 · 豆包改图 3.0</a></nav>
+  
+  </main>
+  <footer class="case-footer">
+    <div class="wrap"><a href="index.html">尹德明 · AI 产品作品集</a><a href="mailto:Yin5912@gmail.com">Yin5912@gmail.com</a></div>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="D5Lite-Auto SU 机位版以 SketchUp 视口约束构图，按参考图生成提示词、匹配 D5 预设并批量保存候选图。">
+  <meta name="theme-color" content="#f8f7f4">
+  <meta property="og:title" content="D5Lite-Auto · 尹德明作品集">
+  <meta property="og:description" content="用 SU 视口确定机位，用参考图指定表现风格。查看一轮四张街道人视实测。">
+  <link rel="stylesheet" href="styles.css">
+  <title>D5Lite-Auto · 尹德明作品集</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="尹德明，作品集首页"><span class="brand-mark" aria-hidden="true">YD</span><span>尹德明</span></a>
+      <nav class="navigation" aria-label="主导航">
+        <a href="index.html#about">关于我</a>
+        <a href="index.html#experience">履历</a>
+        <a href="index.html#why">产品动机</a>
+        <a href="index.html#projects">项目</a>
+        <a href="index.html#questions">产品思考</a>
+        <a href="index.html#contact">联系</a>
+      </nav>
+      <a class="header-resume" href="assets/yin-deming-resume.pdf" download>简历 PDF</a>
+    </div>
+  </header>
+  <main id="main" class="wrap case">
+    <div class="case-back"><a href="index.html#projects">全部项目</a></div>
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="case-intro">
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>SketchUp 与 D5 Lite · SU 机位版</p>
+        <h1 id="case-title">D5Lite-Auto</h1>
+        <p class="case-lead">取景由 SketchUp 决定，参考图提供表现风格。工具按参考图选预设、写提示词，并把设定数量的候选图保存到本地。</p>
+        <div class="actions">
+          <a class="button button-primary" href="#results">查看四张实测</a>
+          <a class="button button-quiet" href="#workflow">查看操作流程</a>
+        </div>
+      </div>
+      <figure class="case-cover d5-cover">
+        <img src="assets/d5lite-su-2.webp" alt="从街道看向一座玻璃办公楼，保留地面人视和沿街空间构图" width="640" height="380" fetchpriority="high">
+        <figcaption>同一 SketchUp 机位生成的街道人视候选图</figcaption>
+      </figure>
+    </section>
+
+    <section class="case-section" aria-labelledby="problem-title">
+      <div class="case-text-grid">
+        <div>
+          <h2 id="problem-title">批量出图时，构图容易被风格带偏</h2>
+          <p>设计师常想沿用模型的人视取景，试不同的光线和材质。参考图的视角有时与模型不同，沿用它的取景会偏离原构图。每换一张参考图，还得重新选预设、改提示词，再逐轮下载。</p>
+        </div>
+        <div>
+          <h2>让机位和风格各有依据</h2>
+          <p>把 SketchUp 视口作为机位、透视和空间布局的依据，把参考图用来提取材质、冷暖与光线。工具用这两类信息写提示词、匹配 D5 预设，再按目标张数安排轮次。结构权重由设计师在 D5 面板中设定。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="case-section" aria-labelledby="results-title">
+      <div class="case-section-heading"><h2 id="results-title">街道人视实测</h2><p>一张参考图、一轮生成，日志记录保存 4 / 4 张。四张都呈现同一栋办公楼的街道人视，天空明暗、路面反光和树木配景各有变化。</p></div>
+      <div class="result-grid">
+        <figure class="case-cover result-tile">
+          <a href="assets/d5lite-su-1.webp"><img src="assets/d5lite-su-1.webp" alt="打开实测图：带倒影的湿润路面和深蓝色天空" width="640" height="380" loading="lazy"></a>
+          <figcaption>湿润路面与较暗天空</figcaption>
+        </figure>
+        <figure class="case-cover result-tile">
+          <a href="assets/d5lite-su-2.webp"><img src="assets/d5lite-su-2.webp" alt="打开实测图：浅蓝色天空和树下的暖色照明" width="640" height="380" loading="lazy"></a>
+          <figcaption>浅蓝天空与街道照明</figcaption>
+        </figure>
+        <figure class="case-cover result-tile">
+          <a href="assets/d5lite-su-3.webp"><img src="assets/d5lite-su-3.webp" alt="打开实测图：左侧亮天空和右侧的树荫" width="640" height="380" loading="lazy"></a>
+          <figcaption>明亮天光与树荫</figcaption>
+        </figure>
+        <figure class="case-cover result-tile">
+          <a href="assets/d5lite-su-4.webp"><img src="assets/d5lite-su-4.webp" alt="打开实测图：暖光照亮办公楼下部，玻璃立面反射天空" width="640" height="380" loading="lazy"></a>
+          <figcaption>暖色侧光与玻璃反射</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="workflow" class="case-section" aria-labelledby="workflow-title">
+      <div class="case-section-heading"><h2 id="workflow-title">从 SketchUp 取景到批量落盘</h2></div>
+      <ol class="steps">
+        <li><h3>确认同一机位</h3><p>在 SketchUp 调好视角，让 D5 重新捕获当前视口。</p></li>
+        <li><h3>导入参考图</h3><p>选输出目录、画质和保存张数，可补充材质、光照或配景要求。</p></li>
+        <li><h3>选预设、写提示词</h3><p>机位默认只看 SU 截图，同批同一视口只判一次。已知是街景时可锁定街道人视。</p></li>
+        <li><h3>出图并复核</h3><p>D5 每轮生成 4 张，工具按目标张数下载。日志核对保存数量，D5 的 T 面板核对实际提示词。</p></li>
+      </ol>
+      <div class="result-grid workflow-evidence">
+        <figure class="case-cover result-tile">
+          <a href="assets/d5lite-su-settings.webp"><img src="assets/d5lite-su-settings.webp" alt="打开批量工具设置截图，可见自动选风格、自动写词、视觉 API 和出图机位" width="1180" height="843" loading="lazy"></a>
+          <figcaption>批量设置：默认按 SU 截图判定机位，可锁定街道人视</figcaption>
+        </figure>
+        <figure class="case-cover result-tile">
+          <a href="assets/d5lite-su-log.webp"><img src="assets/d5lite-su-log.webp" alt="打开实测日志，可见高层办公预设、已核对的提示词和已生成 4 / 4 张" width="1136" height="489" loading="lazy"></a>
+          <figcaption>运行日志：选中高层办公预设，实测保存 4 / 4 张</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="prompt-title">
+      <div class="d5-feature">
+        <div class="d5-feature-copy">
+          <h2 id="prompt-title">生成后能核对实际用词</h2>
+          <p>工具默认用智谱视觉 API 识别机位、比较 D5 预设示例并生成两版提示词。短版最多 300 字，用于出图并保留在 D5 的 T 面板；完整版可在批次结果中查看。</p>
+          <p>机位证据不足时保留原取景并跳过自动预设。街道人视找不到合适的预设时，用 SU 底图与提示词继续；提示词生成失败时跳过对应参考图并记录原因。</p>
+        </div>
+        <figure class="case-cover result-tile">
+          <a href="assets/d5lite-su-prompt.webp"><img src="assets/d5lite-su-prompt.webp" alt="打开 D5 面板截图，可查看工具栏 T 面板内实际填入的街道人视提示词" width="1432" height="778" loading="lazy"></a>
+          <figcaption>D5 的 T 面板保留该批次最后使用的短提示词</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section note-section" aria-labelledby="context-title">
+      <div><h2 id="context-title">衔接局部返修</h2><p>从批量结果里挑出要交付的候选图。只需要改动一小块时，可以用<a href="doubao.html">豆包改图 3.0</a>框选区域、生成并原位回贴。</p></div>
+    </section>
+    <nav class="case-next" aria-label="更多项目"><a class="button button-quiet" href="index.html#projects">全部项目</a><a class="button button-primary" href="juli.html">下一项目 · 句里</a></nav>
+  </main>
+  <footer class="case-footer">
+    <div class="wrap"><a href="index.html">尹德明 · AI 产品作品集</a><a href="mailto:Yin5912@gmail.com">Yin5912@gmail.com</a></div>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用 Photoshop 选区、红线和文字定义建筑效果图的局部修改，生成后原位回贴到新图层。">
+  <meta name="theme-color" content="#f8f7f4">
+  <meta property="og:title" content="豆包改图 3.0 · 尹德明作品集">
+  <meta property="og:description" content="用 Photoshop 选区、红线和文字定义建筑效果图的局部修改，生成后原位回贴到新图层。">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <title>豆包改图 3.0 · 尹德明作品集</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="尹德明，作品集首页"><span class="brand-mark" aria-hidden="true">YD</span><span>尹德明</span></a>
+      <nav class="navigation" aria-label="主导航">
+        <a href="index.html#about">关于我</a>
+        <a href="index.html#experience">履历</a>
+        <a href="index.html#why">产品动机</a>
+        <a href="index.html#projects">项目</a>
+        <a href="index.html#questions">产品思考</a>
+        <a href="index.html#contact">联系</a>
+      </nav>
+      <a class="header-resume" href="assets/yin-deming-resume.pdf" download>简历 PDF</a>
+    </div>
+  </header>
+  <main id="main" class="wrap case">
+    <div class="case-back"><a href="index.html#projects">全部项目</a></div>
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="case-intro">
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>Photoshop 局部返修工具</p>
+        <h1 id="case-title">豆包改图 3.0</h1>
+        <p class="case-lead">为建筑效果图的局部返修设计一条从框选、标注、生成到原位回贴的流程。</p>
+        <div class="actions"><a class="button button-primary" href="#comparison">查看前后对比</a><a class="button button-quiet" href="#demo">看操作实录</a></div>
+      </div>
+      <figure class="case-cover"><img src="assets/courtyard-full-after.webp" alt="建筑园区效果图，庭院草坪的边缘新增了树木" width="2000" height="1109" fetchpriority="high"><figcaption>局部补树后，建筑园区同机位全图</figcaption></figure>
+    </section>
+    
+    <section class="case-section" aria-labelledby="problem-title">
+      <div class="case-text-grid">
+        <div><h2 id="problem-title">为什么需要这个工具</h2><p>设计师收到「草坪给几棵树」这类反馈时，需要把位置、边界和希望保留的内容交代清楚。整图交给生成工具容易牵连周边画面，手动把裁片贴回 Photoshop 又需要重新对齐。</p></div>
+        <div><h2>把修改留在选区内</h2><p>用 Photoshop 选区确定工作范围，用红线与文字表达选区里的修改要求。生成结果按原位置回贴到新图层，设计师可以和原图切换对照，再决定是否采用。</p></div>
+      </div>
+    </section>
+    <section id="demo" class="case-section" aria-labelledby="demo-title">
+      <div class="case-section-heading"><h2 id="demo-title">操作实录</h2><p>这段 28 秒实录展示同一次补树修改如何从 Photoshop 选区回到原图。</p></div>
+      <div class="case-video">
+        <video controls playsinline preload="metadata" poster="assets/video-poster.webp" aria-label="豆包改图 3.0 建筑效果图局部补树操作实录">
+          <source src="assets/doubao-retouch.mp4" type="video/mp4">
+          <a href="assets/doubao-retouch.mp4">打开演示视频</a>
+        </video>
+      </div>
+      <ol class="steps">
+          <li><h3>框选</h3><p>在 Photoshop 选中需要修订的区域。</p></li>
+          <li><h3>标注</h3><p>用红线圈出要补树的草坪，并输入修改要求。</p></li>
+          <li><h3>生成</h3><p>将选区和编辑要求送入生成流程。</p></li>
+          <li><h3>回贴</h3><p>把生成结果原位贴回新图层，再和原图比对。</p></li>
+        </ol>
+    </section>
+    <section id="comparison" class="case-section" aria-labelledby="compare-title">
+      <div class="case-section-heading"><h2 id="compare-title">同一片草坪的前后对比</h2><p>滑动查看同一机位的局部放大图，重点看草坪边缘和步道旁新增的树木，也可以打开整图检查周边。</p></div>
+      <figure class="comparison">
+        <div class="comparison-image" data-compare>
+          <img src="assets/courtyard-before.webp" alt="修改前，草坪边缘的树木较少" width="1440" height="948" loading="lazy">
+          <img class="comparison-after" src="assets/courtyard-after.webp" alt="修改后，草坪边缘与步道附近新增了几棵树" width="1440" height="948" loading="lazy">
+          <span class="compare-chip compare-chip-before">修改前</span><span class="compare-chip compare-chip-after">修改后</span>
+          <span class="compare-divider" aria-hidden="true"></span>
+        </div>
+        <figcaption class="compare-controls">
+          <label for="compare-range">调整对比位置</label>
+          <input id="compare-range" type="range" min="0" max="100" value="50" data-compare-range>
+        </figcaption>
+      </figure>
+      <div class="actions">
+        <a class="button button-quiet" href="assets/courtyard-full-before.webp">打开修改前整图</a>
+        <a class="button button-quiet" href="assets/courtyard-full-after.webp">打开修改后整图</a>
+      </div>
+    </section>
+    <section class="case-section" aria-labelledby="trial-title">
+      <div class="case-section-heading"><h2 id="trial-title">进一步试验建筑构件修复</h2><p>当修改对象是屋顶、檐口等建筑构件时，轮廓和位置也需要约束。</p></div>
+      <div class="trial-panel">
+        <div><h3>结构参考</h3><p>试用 RunningHub 工作流，以同机位 SketchUp 截图约束建筑边线，以原效果图提供材质、光照与色调，合成时按蒙版回贴。</p></div>
+        <div><h3>试跑发现</h3><p>一次覆盖多栋建筑的试跑出现退台颜色变化和塔楼窗格失真。下一轮计划缩小蒙版到单个屋顶并降低降噪强度，分别核对几何与色调。</p></div>
+      </div>
+    </section>
+    <nav class="case-next" aria-label="更多项目"><a class="button button-quiet" href="index.html#projects">全部项目</a><a class="button button-primary" href="d5lite.html">下一项目 · D5Lite-Auto</a></nav>
+  
+  </main>
+  <footer class="case-footer">
+    <div class="wrap"><a href="index.html">尹德明 · AI 产品作品集</a><a href="mailto:Yin5912@gmail.com">Yin5912@gmail.com</a></div>
+  </footer>
+</body>
+</html>
+
