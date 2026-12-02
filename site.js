@@ -55,3 +55,49 @@ if (copyButton && copyStatus && email && navigator.clipboard?.writeText) {
   });
 }
 
+const renderViewer = document.querySelector("[data-render-viewer]");
+const renderingLinks = [...document.querySelectorAll("[data-render-image]")];
+
+if (renderViewer && renderingLinks.length && typeof renderViewer.showModal === "function") {
+  const fullImage = renderViewer.querySelector("[data-render-full]");
+  const caption = renderViewer.querySelector("[data-render-caption]");
+  const position = renderViewer.querySelector("[data-render-position]");
+  let currentImage = 0;
+  let returnFocus;
+
+  const showRendering = (index) => {
+    currentImage = (index + renderingLinks.length) % renderingLinks.length;
+    const link = renderingLinks[currentImage];
+    fullImage.src = link.href;
+    fullImage.alt = link.querySelector("img").alt;
+    caption.textContent = link.dataset.caption;
+    position.textContent = (currentImage + 1) + " / " + renderingLinks.length;
+  };
+
+  renderingLinks.forEach((link, index) => {
+    link.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      returnFocus = link;
+      showRendering(index);
+      renderViewer.showModal();
+    });
+  });
+
+  renderViewer.querySelector("[data-render-previous]").addEventListener("click", () => {
+    showRendering(currentImage - 1);
+  });
+  renderViewer.querySelector("[data-render-next]").addEventListener("click", () => {
+    showRendering(currentImage + 1);
+  });
+  renderViewer.addEventListener("keydown", (event) => {
+    const directions = { ArrowLeft: -1, ArrowRight: 1 };
+    const direction = directions[event.key];
+    if (!direction) return;
+    event.preventDefault();
+    showRendering(currentImage + direction);
+  });
+  renderViewer.addEventListener("close", () => {
+    returnFocus?.focus();
+  });
+}
