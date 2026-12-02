@@ -7,8 +7,9 @@
   <meta name="theme-color" content="#f8f7f4">
   <meta property="og:title" content="豆包改图 3.0 · 尹德明作品集">
   <meta property="og:description" content="用 Photoshop 选区、红线和文字定义建筑效果图的局部修改，生成后原位回贴到新图层。">
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <link rel="canonical" href="https://demingian.github.io/doubao.html">
+  <link rel="stylesheet" href="styles.css?v=mobile">
+  <script src="site.js?v=mobile" defer></script>
   <title>豆包改图 3.0 · 尹德明作品集</title>
 </head>
 <body>
@@ -16,7 +17,8 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="index.html" aria-label="尹德明，作品集首页"><span class="brand-mark" aria-hidden="true">YD</span><span>尹德明</span></a>
-      <nav class="navigation" aria-label="主导航">
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>目录</button>
+      <nav id="site-navigation" class="navigation" aria-label="主导航">
         <a href="index.html#about">关于我</a>
         <a href="index.html#experience">履历</a>
         <a href="index.html#why">产品动机</a>
@@ -77,13 +79,6 @@
       <div class="actions">
         <a class="button button-quiet" href="assets/courtyard-full-before.webp">打开修改前整图</a>
         <a class="button button-quiet" href="assets/courtyard-full-after.webp">打开修改后整图</a>
-      </div>
-    </section>
-    <section class="case-section" aria-labelledby="trial-title">
-      <div class="case-section-heading"><h2 id="trial-title">进一步试验建筑构件修复</h2><p>当修改对象是屋顶、檐口等建筑构件时，轮廓和位置也需要约束。</p></div>
-      <div class="trial-panel">
-        <div><h3>结构参考</h3><p>试用 RunningHub 工作流，以同机位 SketchUp 截图约束建筑边线，以原效果图提供材质、光照与色调，合成时按蒙版回贴。</p></div>
-        <div><h3>试跑发现</h3><p>一次覆盖多栋建筑的试跑出现退台颜色变化和塔楼窗格失真。下一轮计划缩小蒙版到单个屋顶并降低降噪强度，分别核对几何与色调。</p></div>
       </div>
     </section>
     <nav class="case-next" aria-label="更多项目"><a class="button button-quiet" href="index.html#projects">全部项目</a><a class="button button-primary" href="d5lite.html">下一项目 · D5Lite-Auto</a></nav>

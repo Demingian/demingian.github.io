@@ -7,8 +7,10 @@
   <meta name="theme-color" content="#f8f7f4">
   <meta property="og:title" content="句里 · 尹德明作品集">
   <meta property="og:description" content="句里是用于英文网页和 PDF 的语境翻译扩展。在原文旁理解词义，把释义、原句和出处收藏到手机单词本。">
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <meta property="og:image" content="https://demingian.github.io/assets/juli-pdf.png">
+  <link rel="canonical" href="https://demingian.github.io/juli.html">
+  <link rel="stylesheet" href="styles.css?v=mobile">
+  <script src="site.js?v=mobile" defer></script>
   <title>句里 · 尹德明作品集</title>
 </head>
 <body>
@@ -16,7 +18,8 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="index.html" aria-label="尹德明，作品集首页"><span class="brand-mark" aria-hidden="true">YD</span><span>尹德明</span></a>
-      <nav class="navigation" aria-label="主导航">
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>目录</button>
+      <nav id="site-navigation" class="navigation" aria-label="主导航">
         <a href="index.html#about">关于我</a>
         <a href="index.html#experience">履历</a>
         <a href="index.html#why">产品动机</a>
@@ -51,11 +54,11 @@
       <div class="case-text-grid">
         <div>
           <h2 id="problem-title">查到了释义，还是读不懂原句</h2>
-          <p>我参考了 Define &amp; Translate 用前后文辅助释义、在网页浮层显示结果的做法，再把问题延伸到两个场景。读专业 PDF 时，要能准确选中想查的词；换到手机复习时，要能找回遇到这个词的原句。</p>
+          <p>读英文网页或专业 PDF 时，切去词典会打断阅读，查到的常见释义也未必符合原句。复习时如果只记下单词和译文，又很难想起当时在哪读到它、它在那句话里是什么意思。</p>
         </div>
         <div>
-          <h2>我负责的部分</h2>
-          <p>我确定了英译简中、网页与 PDF 的产品范围，提出手机单词本、自定义快捷键和音标等需求。试用中记录 PDF 拖选和浮层定位问题，用 Codex 协作实现、测试和部署。</p>
+          <h2>从需求到上线</h2>
+          <p>我独立完成了句里的产品设计、开发、测试和部署。读者可在网页或 PDF 中划词，直接在原文旁查看语境释义，再把译文、原句和出处一起存进手机单词本。</p>
         </div>
       </div>
     </section>

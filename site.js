@@ -1,3 +1,32 @@
+const navToggle = document.querySelector(".nav-toggle");
+const navigation = document.getElementById("site-navigation");
+
+if (navToggle && navigation) {
+  const isExpanded = () => navToggle.getAttribute("aria-expanded") === "true";
+  const closeNavigation = () => navToggle.setAttribute("aria-expanded", "false");
+  const header = navToggle.closest(".site-header");
+
+  navToggle.addEventListener("click", () => {
+    navToggle.setAttribute("aria-expanded", String(!isExpanded()));
+  });
+
+  navigation.addEventListener("click", (event) => {
+    if (event.target.closest("a")) closeNavigation();
+  });
+
+  header.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !isExpanded()) return;
+    closeNavigation();
+    navToggle.focus();
+  });
+
+  document.addEventListener("pointerdown", (event) => {
+    if (isExpanded() && !header.contains(event.target)) closeNavigation();
+  });
+
+  navToggle.hidden = false;
+}
+
 const demoDialog = document.querySelector("[data-demo-dialog]");
 const demoLink = document.querySelector("[data-open-demo]");
 

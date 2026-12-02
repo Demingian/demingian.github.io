@@ -7,7 +7,10 @@
   <meta name="theme-color" content="#f8f7f4">
   <meta property="og:title" content="D5Lite-Auto · 尹德明作品集">
   <meta property="og:description" content="用 SU 视口确定机位，用参考图指定表现风格。查看一轮四张街道人视实测。">
-  <link rel="stylesheet" href="styles.css">
+  <meta property="og:image" content="https://demingian.github.io/assets/d5lite-su-2.webp">
+  <link rel="canonical" href="https://demingian.github.io/d5lite.html">
+  <link rel="stylesheet" href="styles.css?v=mobile">
+  <script src="site.js?v=mobile" defer></script>
   <title>D5Lite-Auto · 尹德明作品集</title>
 </head>
 <body>
@@ -15,7 +18,8 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="index.html" aria-label="尹德明，作品集首页"><span class="brand-mark" aria-hidden="true">YD</span><span>尹德明</span></a>
-      <nav class="navigation" aria-label="主导航">
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>目录</button>
+      <nav id="site-navigation" class="navigation" aria-label="主导航">
         <a href="index.html#about">关于我</a>
         <a href="index.html#experience">履历</a>
         <a href="index.html#why">产品动机</a>

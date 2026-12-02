@@ -9,8 +9,8 @@
   <meta property="og:description" content="把建筑设计、效果图交付和英文阅读里的问题做成 AI 工具。">
   <meta property="og:image" content="https://demingian.github.io/assets/courtyard-full-after.webp">
   <link rel="canonical" href="https://demingian.github.io/">
-  <link rel="stylesheet" href="styles.css?v=renderings">
-  <script src="site.js?v=renderings" defer></script>
+  <link rel="stylesheet" href="styles.css?v=mobile">
+  <script src="site.js?v=mobile" defer></script>
   <title>尹德明 · AI 产品作品集</title>
 </head>
 <body>
@@ -21,7 +21,8 @@
         <span class="brand-mark" aria-hidden="true">YD</span>
         <span>尹德明</span>
       </a>
-      <nav class="navigation" aria-label="主导航">
+      <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>目录</button>
+      <nav id="site-navigation" class="navigation" aria-label="主导航">
         <a href="#about">关于我</a>
         <a href="#experience">履历</a>
         <a href="#why">产品动机</a>
@@ -86,71 +87,70 @@
       </div>
     </section>
 
-    <section id="why" class="section wrap story-section" aria-labelledby="why-title">
-      <div class="motivation-layout">
-        <h2 id="why-title">为什么做产品经理</h2>
-        <div class="story-copy">
-          <p>从 2023 年起，我看着 AI 从找灵感、试风格，一步步走进建筑方案、出图和返修。生成变快以后，新的问题也变得具体了。试不同风格时，怎样保住原来定好的机位？只改一小块时，怎样让结果准确回到原稿？</p>
-          <p>我想在这场变化里找到自己的造船方式。过去做交付，让我知道设计师在哪些环节要反复操作、哪些判断会影响结果。做产品经理，我想把这些问题定义清楚，<strong>用 AI 做出工具，再回到真实工作里验证它有没有用</strong>。</p>
-        </div>
+    <section id="why" class="section wrap home-section story-section" aria-labelledby="why-title">
+      <h2 id="why-title">为什么做产品经理</h2>
+      <div class="story-copy">
+        <p>从 2023 年开始，我在建筑设计和效果图制作中，看到 AI 怎样一点点进入日常工作。起初，它更多是帮我找灵感、试几种画面风格。到今天，效果图行业整个工作方式都在被颠覆。</p>
+        <p>我想在这场洪流里找到自己的造船方式。以前我花很多时间琢磨一张图怎么做出来，现在我也会追问：<strong>哪些工作可以交给 AI，哪些判断应该留给设计师？</strong>人和工具之间的分工变了，原来的流程也可以重新设计。</p>
+        <p>我想转向 AI 产品经理的原因，就是因为这些变化让我对一件事越来越感兴趣：怎么从真实工作里找到值得解决的问题，再把想法做成别人也能用的产品。</p>
       </div>
     </section>
 
-    <section id="projects" class="section wrap works" aria-labelledby="projects-title">
-      <div class="section-heading"><h2 id="projects-title">我现在做了什么</h2></div>
+    <section id="projects" class="section wrap home-section" aria-labelledby="projects-title">
+      <h2 id="projects-title">我现在做了什么</h2>
       <div class="project-list">
         <article class="project-row" aria-labelledby="project-doubao">
-          <a class="project-media" href="doubao.html" aria-label="查看豆包改图 3.0 项目详情">
-            <img src="assets/courtyard-full-after.webp" width="2000" height="1109" alt="局部补树后的建筑园区效果图" loading="lazy">
-          </a>
           <div class="project-summary">
-            <p class="project-kind">Photoshop 局部返修</p>
             <h3 id="project-doubao">豆包改图 3.0</h3>
+            <p class="project-kind">Photoshop 局部返修</p>
             <p>只用文字描述补树，位置很难说准，生成结果手动贴回 Photoshop 还要对齐。我用选区、红线和文字一起限定修改范围，让生成结果<strong>原位贴回新图层</strong>。操作实录和同一机位的前后图展示了草坪补树的过程与结果。</p>
             <div class="actions">
               <a class="button button-primary" href="doubao.html" aria-label="查看案例 · 豆包改图 3.0">查看案例</a>
               <a class="button button-quiet" data-open-demo href="doubao.html#demo">播放 28 秒实录</a>
             </div>
           </div>
+          <a class="project-media" href="doubao.html" aria-label="查看豆包改图 3.0 项目详情">
+            <img src="assets/courtyard-full-after.webp" width="2000" height="1109" alt="局部补树后的建筑园区效果图" loading="lazy">
+          </a>
         </article>
         <article class="project-row" aria-labelledby="project-d5">
-          <a class="project-media" href="d5lite.html" aria-label="查看 D5Lite-Auto 项目详情">
-            <img src="assets/d5lite-su-2.webp" alt="SU 机位版实测，街道人视下的办公楼" width="640" height="380" loading="lazy">
-          </a>
           <div class="project-summary">
-            <p class="project-kind">保留机位的批量出图</p>
             <h3 id="project-d5">D5Lite-Auto</h3>
+            <p class="project-kind">保留机位的批量出图</p>
             <p>同一模型要试多种材质和光线，设计师得反复设置、生成和下载，参考图还可能把机位带偏。工具用 <strong>SketchUp 视口约束构图</strong>，从参考图取风格，自动选预设、写提示词并保存。街道人视实测一轮保存了四张候选图。</p>
             <div class="actions"><a class="button button-quiet" href="d5lite.html" aria-label="查看案例 · D5Lite-Auto">查看案例</a></div>
           </div>
+          <a class="project-media" href="d5lite.html" aria-label="查看 D5Lite-Auto 项目详情">
+            <img src="assets/d5lite-su-2.webp" alt="SU 机位版实测，街道人视下的办公楼" width="640" height="380" loading="lazy">
+          </a>
         </article>
         <article class="project-row" aria-labelledby="project-juli">
-          <a class="project-media project-media-interface" href="juli.html" aria-label="查看句里项目详情">
-            <img src="assets/juli-pdf.png" alt="句里 PDF 阅读器的划词浮层将 setback 解释为退界距离" width="1120" height="760" loading="lazy">
-          </a>
           <div class="project-summary">
-            <p class="project-kind">语境翻译与手机单词本</p>
             <h3 id="project-juli">句里</h3>
+            <p class="project-kind">语境翻译与手机单词本</p>
             <p>读英文网页或 PDF 时，切去词典会打断阅读，查到的释义也可能和原句不符。我做了一个 Chrome 扩展，让读者在原文旁看语境释义，并把<strong>译文、原句和出处</strong>一起收藏到手机。示例建筑 PDF 里的 <span lang="en">setback</span>，在这里是「退界距离」。</p>
             <div class="actions"><a class="button button-quiet" href="juli.html" aria-label="查看案例 · 句里">查看案例</a></div>
           </div>
+          <a class="project-media project-media-interface" href="juli.html" aria-label="查看句里项目详情">
+            <img src="assets/juli-pdf.png" alt="句里 PDF 阅读器的划词浮层将 setback 解释为退界距离" width="1120" height="760" loading="lazy">
+          </a>
         </article>
       </div>
     </section>
 
-    <section id="questions" class="section questions-section" aria-labelledby="questions-title">
-      <div class="wrap">
-        <div class="editorial-column">
+    <section id="questions" class="questions-section" aria-labelledby="questions-title">
+      <div class="section wrap home-section">
+        <div>
           <p class="section-label">我关心的问题</p>
           <h2 id="questions-title">什么是真问题？</h2>
-          <div class="story-copy">
-            <p><strong>真问题</strong>在实际工作里有看得见的代价，有时是反复返工，有时是结果出来了却用不了。<strong>假问题</strong>往往来自对使用方式的设想，做出来能演示，放进日常流程却很少有人需要这么做。</p>
-            <div class="reflection-case">
-              <h3>一次语音改图试用</h3>
-              <p>我在豆包改图里试过让设计师边画圈边口述，再由 AI 整理需求。我原以为这比打字快，给同事试用后才发现，他们在办公室里几乎没用这项功能，改图效率也没有明显提高。</p>
-            </div>
-            <p class="reflection-takeaway">这次试用让我更确定，值得解决的是让 AI 准确理解「改哪里、改什么」。输入方式能不能帮上忙，要用实际工作里的结果来验证。</p>
+        </div>
+        <div class="story-copy">
+          <p><strong>真问题</strong>在实际工作里有看得见的代价，有时是反复返工，有时是结果出来了却用不了。<strong>假问题</strong>往往来自对使用方式的设想，做出来能演示，放进日常流程却很少有人需要这么做。</p>
+          <div class="reflection-case">
+            <h3>一次语音改图试用</h3>
+            <p>我在豆包改图里试过让设计师边画圈边口述，再由 AI 整理需求。我原以为这比打字快，给同事试用后才发现，他们在办公室里几乎没用这项功能，改图效率也没有明显提高。</p>
           </div>
+          <p class="reflection-takeaway">这次试用让我更确定，值得解决的是让 AI 准确理解「改哪里、改什么」。输入方式能不能帮上忙，要用实际工作里的结果来验证。</p>
         </div>
       </div>
     </section>
@@ -159,7 +159,7 @@
         <h2 id="render-feature-title" class="render-title"><span>效果图</span><span>作品集</span></h2>
         <div class="render-feature-footer">
           <p>建筑外观、室内空间与城市景观。</p>
-          <a class="button render-cta" href="renderings.html">查看全部 9 张效果图</a>
+          <a class="button render-cta" href="renderings.html">查看全部效果图</a>
         </div>
       </div>
     </section>
