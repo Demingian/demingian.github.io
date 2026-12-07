@@ -8,7 +8,7 @@
   <meta property="og:title" content="豆包改图 3.0 · 尹德明作品集">
   <meta property="og:description" content="用 Photoshop 选区、红线和文字定义建筑效果图的局部修改，生成后原位回贴到新图层。">
   <link rel="canonical" href="https://demingian.github.io/doubao.html">
-  <link rel="stylesheet" href="styles.css?v=mobile">
+  <link rel="stylesheet" href="styles.css?v=doubao-evolution">
   <script src="site.js?v=mobile" defer></script>
   <title>豆包改图 3.0 · 尹德明作品集</title>
 </head>
@@ -35,51 +35,133 @@
       <div class="case-intro">
         <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>Photoshop 局部返修工具</p>
         <h1 id="case-title">豆包改图 3.0</h1>
-        <p class="case-lead">为建筑效果图的局部返修设计一条从框选、标注、生成到原位回贴的流程。</p>
-        <div class="actions"><a class="button button-primary" href="#comparison">查看前后对比</a><a class="button button-quiet" href="#demo">看操作实录</a></div>
+        <p class="case-lead">在 Photoshop 框选和标注，生成后把结果原位贴回新图层。</p>
+        <div class="actions">
+          <a class="button button-primary" href="#comparison">查看前后对比</a>
+          <a class="button button-quiet" href="#demo">看操作实录</a>
+          <a class="button button-quiet" href="#evolution">查看版本迭代</a>
+        </div>
       </div>
       <figure class="case-cover"><img src="assets/courtyard-full-after.webp" alt="建筑园区效果图，庭院草坪的边缘新增了树木" width="2000" height="1109" fetchpriority="high"><figcaption>局部补树后，建筑园区同机位全图</figcaption></figure>
     </section>
     
     <section class="case-section" aria-labelledby="problem-title">
       <div class="case-text-grid">
-        <div><h2 id="problem-title">为什么需要这个工具</h2><p>设计师收到「草坪给几棵树」这类反馈时，需要把位置、边界和希望保留的内容交代清楚。整图交给生成工具容易牵连周边画面，手动把裁片贴回 Photoshop 又需要重新对齐。</p></div>
-        <div><h2>把修改留在选区内</h2><p>用 Photoshop 选区确定工作范围，用红线与文字表达选区里的修改要求。生成结果按原位置回贴到新图层，设计师可以和原图切换对照，再决定是否采用。</p></div>
+        <div>
+          <h2 id="problem-title">最初的需求</h2>
+          <p>客户说「草坪加几棵树」，设计师需要只改这片草坪，同时省掉裁图、导入和手动对齐的重复操作。</p>
+        </div>
+        <div>
+          <h2>AI 容易错在哪里</h2>
+          <p>只写「补树」，模型可能把树放偏。生成范围过大时，也可能把本来要保留的步道和建筑边线一起重画。</p>
+        </div>
+      </div>
+    </section>
+    <section id="evolution" class="case-section" aria-labelledby="evolution-title">
+      <div class="case-section-heading">
+        <h2 id="evolution-title">版本迭代</h2>
+        <p>从 PS 脚本到悬浮助手。点击截图查看原图。</p>
+      </div>
+      <ol class="doubao-evolution-grid" role="list">
+        <li>
+          <div class="doubao-version-media">
+            <a href="assets/doubao-v1-workflow.jpg" aria-label="放大 1.0 工作流示意图">
+              <img src="assets/doubao-v1-workflow.jpg" width="1100" height="372" loading="lazy" decoding="async" alt="PS 脚本导出选区与任务，后台生成后按坐标贴回">
+            </a>
+          </div>
+          <h3><span class="doubao-version">1.0</span>跑通原位回贴</h3>
+          <p>PS 脚本导出选区、坐标和需求，后台生成并按坐标贴回。部署要配置脚本和守护进程，出错时只有「没反应」。</p>
+        </li>
+        <li>
+          <div class="doubao-version-media">
+            <a href="assets/doubao-v2-window.jpg" aria-label="放大 2.0.5 单窗口界面">
+              <img src="assets/doubao-v2-window.jpg" width="776" height="639" loading="lazy" decoding="async" alt="2.0.5 的工作窗口集中显示连接状态、改图按钮和最近任务">
+            </a>
+          </div>
+          <h3><span class="doubao-version">2.0</span>收进一个窗口</h3>
+          <p>独立 EXE 直接连接运行中的 Photoshop。安装、连接状态和改图集中到一个窗口，安装进度按步骤显示。</p>
+        </li>
+        <li>
+          <div class="doubao-version-media">
+            <a href="assets/doubao-v2-history.jpg" aria-label="放大 2.0.7 历史记录界面">
+              <img src="assets/doubao-v2-history.jpg" width="776" height="639" loading="lazy" decoding="async" alt="2.0.7 窗口下方列有历史需求、任务状态和耗时">
+            </a>
+          </div>
+          <h3><span class="doubao-version">2.0.1–2.0.9</span>按试用反馈修正</h3>
+          <p>试用发现出图后取不回、Photoshop 误报和断线。我加了大图就绪检查、备用脚本通道和自动重连，并把「正忙」和「未连接」分开。历史保留失败原因，需求可直接复用。</p>
+        </li>
+        <li>
+          <div class="doubao-version-media">
+            <a href="assets/doubao-v3-auto.jpg" aria-label="放大 3.0 豆包全自动界面">
+              <img src="assets/doubao-v3-auto.jpg" width="460" height="760" loading="lazy" decoding="async" alt="3.0 竖向悬浮助手，当前选中豆包全自动">
+            </a>
+            <a href="assets/doubao-v3-assisted.jpg" aria-label="放大 3.0 其他网站半自动界面">
+              <img src="assets/doubao-v3-assisted.jpg" width="460" height="760" loading="lazy" decoding="async" alt="3.0 竖向悬浮助手，当前选中其他网站半自动">
+            </a>
+          </div>
+          <h3><span class="doubao-version">3.0</span>贴着 Photoshop 用</h3>
+          <p>把选区预览、需求标注和结果收进竖向悬浮窗。豆包走全自动，其他网站用拖出选区、粘回结果的半自动方式。3.0 目前在本地验证。</p>
+        </li>
+      </ol>
+      <div class="doubao-design-system">
+        <h3>设计系统的调整</h3>
+        <p>试用反馈先推动状态提示细分，再推动常用操作集中。2.x 分开显示任务进度、连接状态和失败原因。3.0 把选区预览、需求标注和结果回贴固定在三个区块，切换模式时只换生成入口。</p>
       </div>
     </section>
     <section id="demo" class="case-section" aria-labelledby="demo-title">
-      <div class="case-section-heading"><h2 id="demo-title">操作实录</h2><p>这段 28 秒实录展示同一次补树修改如何从 Photoshop 选区回到原图。</p></div>
+      <div class="case-section-heading"><h2 id="demo-title">操作实录</h2><p>28 秒看一次草坪补树，从框选、红线标注到生成并回贴。</p></div>
       <div class="case-video">
         <video controls playsinline preload="metadata" poster="assets/video-poster.webp" aria-label="豆包改图 3.0 建筑效果图局部补树操作实录">
           <source src="assets/doubao-retouch.mp4" type="video/mp4">
           <a href="assets/doubao-retouch.mp4">打开演示视频</a>
         </video>
       </div>
-      <ol class="steps">
-          <li><h3>框选</h3><p>在 Photoshop 选中需要修订的区域。</p></li>
-          <li><h3>标注</h3><p>用红线圈出要补树的草坪，并输入修改要求。</p></li>
-          <li><h3>生成</h3><p>将选区和编辑要求送入生成流程。</p></li>
-          <li><h3>回贴</h3><p>把生成结果原位贴回新图层，再和原图比对。</p></li>
-        </ol>
     </section>
     <section id="comparison" class="case-section" aria-labelledby="compare-title">
-      <div class="case-section-heading"><h2 id="compare-title">同一片草坪的前后对比</h2><p>滑动查看同一机位的局部放大图，重点看草坪边缘和步道旁新增的树木，也可以打开整图检查周边。</p></div>
-      <figure class="comparison">
-        <div class="comparison-image" data-compare>
-          <img src="assets/courtyard-before.webp" alt="修改前，草坪边缘的树木较少" width="1440" height="948" loading="lazy">
-          <img class="comparison-after" src="assets/courtyard-after.webp" alt="修改后，草坪边缘与步道附近新增了几棵树" width="1440" height="948" loading="lazy">
-          <span class="compare-chip compare-chip-before">修改前</span><span class="compare-chip compare-chip-after">修改后</span>
-          <span class="compare-divider" aria-hidden="true"></span>
+      <div class="case-section-heading"><h2 id="compare-title">同一片草坪的前后对比</h2><p>拖动滑块查看同一机位，也可打开整图检查周边。</p></div>
+      <div class="doubao-comparison-layout">
+        <div>
+          <figure class="comparison">
+            <div class="comparison-image" data-compare>
+              <img src="assets/courtyard-before.webp" alt="修改前，草坪边缘的树木较少" width="1440" height="948" loading="lazy">
+              <img class="comparison-after" src="assets/courtyard-after.webp" alt="修改后，草坪边缘与步道附近新增了几棵树" width="1440" height="948" loading="lazy">
+              <span class="compare-chip compare-chip-before">修改前</span>
+              <span class="compare-chip compare-chip-after">修改后</span>
+              <span class="compare-divider" aria-hidden="true"></span>
+            </div>
+            <figcaption class="compare-controls">
+              <label for="compare-range">调整对比位置</label>
+              <input id="compare-range" type="range" min="0" max="100" value="50" data-compare-range>
+            </figcaption>
+          </figure>
+          <div class="actions">
+            <a class="button button-quiet" href="assets/courtyard-full-before.webp">打开修改前整图</a>
+            <a class="button button-quiet" href="assets/courtyard-full-after.webp">打开修改后整图</a>
+          </div>
         </div>
-        <figcaption class="compare-controls">
-          <label for="compare-range">调整对比位置</label>
-          <input id="compare-range" type="range" min="0" max="100" value="50" data-compare-range>
-        </figcaption>
-      </figure>
-      <div class="actions">
-        <a class="button button-quiet" href="assets/courtyard-full-before.webp">打开修改前整图</a>
-        <a class="button button-quiet" href="assets/courtyard-full-after.webp">打开修改后整图</a>
+        <dl class="doubao-validation">
+          <div><dt>人工发现错误</dt><dd>切换原图和回贴图层，看新增的树是否越过草坪边界，步道或建筑有没有被连带改动。</dd></div>
+          <div><dt>反馈修正</dt><dd>如果树的位置偏了，就重新圈定范围，并在需求里加上「只在步道旁草坪补树，保留步道」，再生成一版。</dd></div>
+          <div><dt>质量检查</dt><dd>程序等大图加载稳定后才取回，并记录需求、状态、耗时和结果。设计师核对修改范围、原有结构和回贴接缝，再决定是否采用。</dd></div>
+        </dl>
       </div>
+    </section>
+    <section id="retrospective" class="case-section" aria-labelledby="retrospective-title">
+      <div class="case-section-heading"><h2 id="retrospective-title">项目复盘</h2></div>
+      <dl class="doubao-retrospective">
+        <div>
+          <dt>技术取舍</dt>
+          <dd>试过边画圈边说，让 AI 整理修改需求。同事在办公室试用时几乎没用语音，改图效率也没明显提升。主流程以圈选、红线和文字为主。</dd>
+        </div>
+        <div>
+          <dt>当前不足</dt>
+          <dd>其他生图站点目前只能半自动。工具能导出选区并原位回贴，上传、触发生成和取回结果还需要手动完成。</dd>
+        </div>
+        <div>
+          <dt>下一步计划</dt>
+          <dd>大场景和复杂曲面重绘时容易结构错乱。我计划把结构重绘接入现有流程，用同机位 SketchUp 图约束轮廓和构件位置，先以单个构件验证结构、色调和接缝，再扩大范围。</dd>
+        </div>
+      </dl>
     </section>
     <nav class="case-next" aria-label="更多项目"><a class="button button-quiet" href="index.html#projects">全部项目</a><a class="button button-primary" href="d5lite.html">下一项目 · D5Lite-Auto</a></nav>
   

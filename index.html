@@ -9,7 +9,7 @@
   <meta property="og:description" content="把建筑设计、效果图交付和英文阅读里的问题做成 AI 工具。">
   <meta property="og:image" content="https://demingian.github.io/assets/courtyard-full-after.webp">
   <link rel="canonical" href="https://demingian.github.io/">
-  <link rel="stylesheet" href="styles.css?v=mobile">
+  <link rel="stylesheet" href="styles.css?v=project-questions">
   <script src="site.js?v=mobile" defer></script>
   <title>尹德明 · AI 产品作品集</title>
 </head>
@@ -138,19 +138,31 @@
       </div>
     </section>
 
-    <section id="questions" class="questions-section" aria-labelledby="questions-title">
+    <section id="questions" class="section wrap home-section" aria-labelledby="questions-title">
+      <h2 id="questions-title">项目问答</h2>
+      <div class="project-questions">
+        <section class="story-copy" aria-labelledby="usefulness-question">
+          <h3 id="usefulness-question">你怎么知道做出来的东西有用？</h3>
+          <p>我通常从自己工作里反复遇到的麻烦入手，再和同事聊，看看他们是不是也卡在这一步。做出工具后，我会拿真实任务给他们试，看原来费事的操作有没有减少。</p>
+          <p>比如我试过让同事边画圈边说修改要求，再让 AI 整理成指令。我以为口述会比打字快，实际在办公室里几乎没人用，改图效率也没有明显提高。<strong>这次试用让我把画圈和文字输入留在了主流程里。</strong></p>
+        </section>
+        <section class="story-copy" aria-labelledby="similar-tools-question">
+          <h3 id="similar-tools-question">已经有 AI 改图网站，为什么还要做豆包改图？</h3>
+          <p>拿作品集里的庭院图来说，我只想在步道旁的草坪补几棵树。网站能生成树，但我要交付的是<strong>手里这份分层的 Photoshop 文件</strong>。以前每试一版，我都要把结果贴回原图、手动对齐，再检查树有没有越过草坪边界，旁边的步道有没有被改动。</p>
+          <p>现在我在 PS 里圈出草坪，生成结果会按原位置贴回新图层，开关图层就能和原稿比较。用豆包时，提交和取图也可以自动完成。已经有其他改图网站会员的设计师，只要网站支持局部编辑，就可以继续用它出图，手动取回结果后，仍由工具对齐回贴。</p>
+        </section>
+      </div>
+    </section>
+
+    <section id="research" class="questions-section" aria-labelledby="research-title">
       <div class="section wrap home-section">
         <div>
-          <p class="section-label">我关心的问题</p>
-          <h2 id="questions-title">什么是真问题？</h2>
+          <p class="section-label">我想继续解决的问题</p>
+          <h2 id="research-title">AI 重绘时，怎样保住复杂建筑的结构？</h2>
         </div>
         <div class="story-copy">
-          <p><strong>真问题</strong>在实际工作里有看得见的代价，有时是反复返工，有时是结果出来了却用不了。<strong>假问题</strong>往往来自对使用方式的设想，做出来能演示，放进日常流程却很少有人需要这么做。</p>
-          <div class="reflection-case">
-            <h3>一次语音改图试用</h3>
-            <p>我在豆包改图里试过让设计师边画圈边口述，再由 AI 整理需求。我原以为这比打字快，给同事试用后才发现，他们在办公室里几乎没用这项功能，改图效率也没有明显提高。</p>
-          </div>
-          <p class="reflection-takeaway">这次试用让我更确定，值得解决的是让 AI 准确理解「改哪里、改什么」。输入方式能不能帮上忙，要用实际工作里的结果来验证。</p>
+          <p>在我用过的图生图工具里，AI 拿到的是一张二维底图。它能画出可信的材质和光影，但遇到复杂曲面或大跨度异形建筑，很难保证每处构件交接都符合原设计。一次覆盖多栋建筑的重绘，整张图看起来合理，<strong>放大后，我发现塔楼的窗格已经变形了。</strong>这样的图用于投标前，仍要由设计师对照模型逐处核查。</p>
+          <p>下一步，我想把结构重绘接进豆包改图，先拿一个异形屋顶做对照。同一处修改，一次只给效果图，一次再加上同机位的 SketchUp 模型截图。把两版结果分别叠回原设计，看屋顶边线是否吻合、与立面的交接还要手修几处，再决定是否把这一步加进工具里。</p>
         </div>
       </div>
     </section>
